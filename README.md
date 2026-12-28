@@ -61,7 +61,7 @@ I'm a Computer Science student at UET Peshawar, interested in AI and Data Scienc
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/adotak/bas-skip-the-scroll"><img src="images/kites/skip-the-scroll.svg" width="96" alt=""><br><b>Skip the Scroll</b></a><br>
-      Short decks that end, not endless feeds
+      Short decks that end, not endless feeds<br><a href="https://skip-the-scroll.vercel.app">Live</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/adotak/synapse"><img src="images/kites/synapse.svg" width="96" alt=""><br><b>Synapse</b></a><br>
