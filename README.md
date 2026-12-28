@@ -23,7 +23,7 @@ I'm a Computer Science student at UET Peshawar, interested in AI and Data Scienc
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/adotak/LexMind"><img src="images/kites/lexmind.svg" width="96" alt=""><br><b>LexMind</b></a><br>
-      Pakistan's Constitution, with checked citations
+      Pakistan's Constitution, with checked citations<br><a href="https://lexmind-fawn.vercel.app">Live</a>
     </td>
   </tr>
   <tr>
