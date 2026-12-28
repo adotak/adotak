@@ -1,43 +1,77 @@
-# Hi, I'm Ahmad Aziz
+<a href="https://ahmad-aziz-web-portfolio.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/night.svg">
+    <img src="images/day.svg" width="100%" alt="Ahmad Aziz: AI and data projects for people in Pakistan. Twelve paper kites fly over Peshawar's rooftops, one for each project.">
+  </picture>
+</a>
 
 I'm a Computer Science student at UET Peshawar, interested in AI and Data Science, especially projects that help underserved communities in Pakistan. I also organize tech meetups, workshops, and community events.
 
-[Portfolio](https://ahmad-aziz-web-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/ahmadazizktk)
+**[Fly the kites on my portfolio](https://ahmad-aziz-web-portfolio.vercel.app)** or find me on [LinkedIn](https://linkedin.com/in/ahmadazizktk).
+
+## Pick a kite
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/adotak/vitadrive"><img src="images/vitadrive.png" alt="VitaDrive dashboard showing a car's health"></a></td>
-    <td width="50%"><a href="https://github.com/adotak/Oil-Rig-System"><img src="images/oilrigx.png" alt="OilRigX dashboard showing a simulated rig"></a></td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/signbridge"><img src="images/kites/signbridge.svg" width="96" alt=""><br><b>SignBridge</b></a><br>
+      Speech and text to sign language, and back
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/Symptom-Triage-Chatbot"><img src="images/kites/mediguide.svg" width="96" alt=""><br><b>MediGuide</b></a><br>
+      Symptom triage in English and Urdu
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/LexMind"><img src="images/kites/lexmind.svg" width="96" alt=""><br><b>LexMind</b></a><br>
+      Pakistan's Constitution, with checked citations<br><a href="https://lexmind-fawn.vercel.app">Live</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/FloodCommand_Cortexium_AtomCamp"><img src="images/kites/floodcommand.svg" width="96" alt=""><br><b>FloodCommand</b></a><br>
+      Reads flood distress messages and finds a nearby NGO<br><a href="https://flood-command-cortexium-atom-camp.vercel.app">Live</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/shehr-ai"><img src="images/kites/shehr-ai.svg" width="96" alt=""><br><b>Shehr AI</b></a><br>
+      Guide to Pakistan's historic capitals<br><a href="https://shehr-ai.vercel.app">Live</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/vitadrive"><img src="images/kites/vitadrive.svg" width="96" alt=""><br><b>VitaDrive</b></a><br>
+      Car health, maintenance and trips<br><a href="https://vitadrive.vercel.app">Live</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/Oil-Rig-System"><img src="images/kites/oilrigx.svg" width="96" alt=""><br><b>OilRigX</b></a><br>
+      A simulated rig that catches its own leaks
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/agent-chaos-lab"><img src="images/kites/chaos-lab.svg" width="96" alt=""><br><b>Agent Chaos Lab</b></a><br>
+      Crash-tests AI agents with power cuts
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/RoutineMate"><img src="images/kites/routinemate.svg" width="96" alt=""><br><b>RoutineMate</b></a><br>
+      Routine planner for students, built with a teammate
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/MomentMap"><img src="images/kites/momentmap.svg" width="96" alt=""><br><b>MomentMap</b></a><br>
+      Community events that work offline<br><a href="https://adotak.github.io/MomentMap/">Live</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/bas-skip-the-scroll"><img src="images/kites/skip-the-scroll.svg" width="96" alt=""><br><b>Skip the Scroll</b></a><br>
+      Short decks that end, not endless feeds
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/adotak/synapse"><img src="images/kites/synapse.svg" width="96" alt=""><br><b>Synapse</b></a><br>
+      One shared, real-time chat room<br><a href="https://adotak.github.io/synapse/">Live</a>
+    </td>
   </tr>
 </table>
 
-## AI for people in Pakistan
+## Practice kites
 
-- **[SignBridge](https://github.com/adotak/signbridge)**: turns speech and text into sign language with a 3D avatar, and signs back into text and speech. Works on the web, in calls and as a Chrome extension.
-- **[MediGuide](https://github.com/adotak/Symptom-Triage-Chatbot)**: symptom-triage chatbot in English and Urdu, with instant emergency warnings.
-- **[LexMind](https://github.com/adotak/LexMind)**: answers questions about Pakistan's Constitution, and removes any citation it can't verify.
-- **[Shehr AI](https://github.com/adotak/shehr-ai)**: guide to Pakistan's historic capitals. [Live](https://shehr-ai.vercel.app)
-- **[FloodCommand](https://github.com/adotak/FloodCommand_Cortexium_AtomCamp)**: team hackathon demo that reads flood distress messages and picks a nearby NGO. [Live](https://flood-command-cortexium-atom-camp.vercel.app)
-
-## AI and monitoring
-
-- **[VitaDrive](https://github.com/adotak/vitadrive)**: turns car sensor data into health alerts, maintenance forecasts and trip history. [Live](https://vitadrive.vercel.app)
-- **[OilRigX (ORION)](https://github.com/adotak/Oil-Rig-System)**: simulated oil rig where software agents spot leaks early, shut machines down and trace the cause.
-- **[Agent Chaos Lab](https://github.com/adotak/agent-chaos-lab)**: crash-tests AI agents against power cuts, dropped internet, timeouts and repeated requests.
-
-## Apps
-
-- **[RoutineMate](https://github.com/adotak/RoutineMate)**: Flutter routine planner for students, with reminders, a focus timer and a garden that grows. Built with a teammate.
-- **[Skip the Scroll](https://github.com/adotak/bas-skip-the-scroll)**: say what you need and get a short, finite deck instead of an endless feed.
-- **[MomentMap](https://github.com/adotak/MomentMap)**: offline-first community events app in English and Urdu. [Live](https://adotak.github.io/MomentMap/)
-- **[Synapse](https://github.com/adotak/synapse)**: real-time chat room built with React, Node.js and Socket.IO.
-
-## Data Science and learning
-
-- **[Spotify Genre Classification](https://github.com/adotak/spotify-genre-classification)**: predicts a song's genre from its audio features.
-- **[Feature Engineering Toolkit](https://github.com/adotak/Feature-Engineering-Toolkit)**: builds and ranks features from student performance data.
-- **[Naive Bayes Text Classifier](https://github.com/adotak/naive-bayes-text-classifier-machine-learning)**: sorts news posts into 20 topics.
-- **[Smart Attendance](https://github.com/adotak/Smart-Attendance)**: marks attendance by face recognition.
-- **[Online Bookstore API](https://github.com/adotak/Online-Bookstore-Management-API)**: REST API with Node.js, Express and MongoDB.
+Smaller things I built to learn: [predicting a song's genre](https://github.com/adotak/spotify-genre-classification), [ranking features in student data](https://github.com/adotak/Feature-Engineering-Toolkit), [sorting news posts into topics](https://github.com/adotak/naive-bayes-text-classifier-machine-learning), [attendance by face recognition](https://github.com/adotak/Smart-Attendance) and [a bookstore API](https://github.com/adotak/Online-Bookstore-Management-API).
 
 **Tools I use:** Python, FastAPI, scikit-learn, TypeScript, React, Next.js, Node.js, Flutter, Docker, PostgreSQL, MongoDB
